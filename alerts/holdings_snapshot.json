@@ -1,9 +1,9 @@
 {
  "426030": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "holdings": {
-   "Alphabet Inc": 124.0,
    "Amazon.com Inc": 139.0,
+   "Alphabet Inc": 124.0,
    "Bloom Energy Corp": 159.0,
    "Apple Inc": 101.0,
    "Microsoft Corp": 74.0,
@@ -22,24 +22,24 @@
    "Intel Corp": 162.0,
    "Texas Instruments Inc": 33.0,
    "Arista Networks Inc": 42.0,
-   "Micron Technology Inc": 11.0,
    "Okta Inc": 39.0,
-   "Seagate Technology Holdings PLC": 12.0,
+   "Micron Technology Inc": 11.0,
    "Eli Lilly & Co": 5.0,
-   "Western Digital Corp": 18.0,
+   "Seagate Technology Holdings PLC": 12.0,
    "Quantinuum Inc": 136.0,
-   "Taiwan Semiconductor Manufacturing Co Ltd": 13.0,
+   "Western Digital Corp": 18.0,
    "GE Vernova Inc": 6.0,
-   "Astera Labs Inc": 20.0,
+   "Taiwan Semiconductor Manufacturing Co Ltd": 13.0,
    "IonQ Inc": 155.0,
    "Dell Technologies Inc": 12.0,
-   "Bending Spoons SpA": 93.0,
    "Cisco Systems Inc": 41.0,
-   "Sandisk Corp": 40.0,
+   "Astera Labs Inc": 20.0,
+   "Bending Spoons SpA": 93.0,
    "CoreWeave Inc": 71.0,
+   "Sandisk Corp": 40.0,
    "Marvell Technology Inc": 23.0,
-   "Nebius Group NV": 34.0,
    "Lumentum Holdings Inc": 6.0,
+   "Nebius Group NV": 34.0,
    "Agility Robotics Inc": 394.0,
    "KLA Corp": 21.0,
    "Xcel Energy Inc": 35.0,
@@ -47,330 +47,68 @@
    "NextEra Energy Inc": 22.0
   },
   "last_diff": {
-   "from": "2026-12-01",
-   "to": "2026-12-02",
+   "from": "2026-12-03",
+   "to": "2026-12-04",
    "added": [],
-   "removed": [
-    [
-     "Linde PLC",
-     5.0
-    ]
-   ],
-   "changed": [
-    [
-     "Bloom Energy Corp",
-     102.0,
-     158.0,
-     54.90196078431373
-    ],
-    [
-     "Anthropic PBC",
-     93.0,
-     144.0,
-     54.83870967741936
-    ],
-    [
-     "GE Vernova Inc",
-     13.0,
-     6.0,
-     -53.84615384615385
-    ],
-    [
-     "Taiwan Semiconductor Manufacturing Co Ltd",
-     27.0,
-     13.0,
-     -51.851851851851855
-    ],
-    [
-     "KLA Corp",
-     39.0,
-     21.0,
-     -46.15384615384615
-    ],
-    [
-     "Xcel Energy Inc",
-     101.0,
-     69.0,
-     -31.683168316831683
-    ],
-    [
-     "Eli Lilly & Co",
-     7.0,
-     5.0,
-     -28.57142857142857
-    ],
-    [
-     "Meta Platforms Inc",
-     32.0,
-     41.0,
-     28.125
-    ],
-    [
-     "Texas Instruments Inc",
-     43.0,
-     34.0,
-     -20.930232558139537
-    ],
-    [
-     "QUALCOMM Inc",
-     82.0,
-     67.0,
-     -18.292682926829272
-    ],
-    [
-     "Alphabet Inc",
-     104.0,
-     123.0,
-     18.269230769230774
-    ],
-    [
-     "NVIDIA Corp",
-     129.0,
-     112.0,
-     -13.178294573643413
-    ],
-    [
-     "Advanced Micro Devices Inc",
-     46.0,
-     40.0,
-     -13.043478260869563
-    ],
-    [
-     "Seagate Technology Holdings PLC",
-     11.0,
-     12.0,
-     9.09090909090908
-    ],
-    [
-     "Dell Technologies Inc",
-     11.0,
-     12.0,
-     9.09090909090908
-    ],
-    [
-     "Marvell Technology Inc",
-     22.0,
-     23.0,
-     4.545454545454547
-    ]
-   ],
-   "small": [
-    [
-     "Arista Networks Inc",
-     41.0,
-     42.0,
-     2.439024390243901
-    ],
-    [
-     "Crowdstrike Holdings Inc",
-     44.0,
-     45.0,
-     2.2727272727272663
-    ],
-    [
-     "Agility Robotics Inc",
-     386.0,
-     394.0,
-     2.0725388601036343
-    ],
-    [
-     "CoreWeave Inc",
-     70.0,
-     71.0,
-     1.4285714285714164
-    ],
-    [
-     "Palantir Technologies Inc",
-     72.0,
-     73.0,
-     1.3888888888888857
-    ],
-    [
-     "SK hynix Inc",
-     75.0,
-     76.0,
-     1.3333333333333428
-    ],
-    [
-     "Apple Inc",
-     100.0,
-     101.0,
-     1.0
-    ],
-    [
-     "Space Exploration Technologies Corp",
-     110.0,
-     111.0,
-     0.9090909090909065
-    ],
-    [
-     "Quantinuum Inc",
-     135.0,
-     136.0,
-     0.7407407407407334
-    ],
-    [
-     "Amazon.com Inc",
-     138.0,
-     139.0,
-     0.7246376811594217
-    ]
-   ],
-   "minor": 12
+   "removed": [],
+   "changed": [],
+   "small": [],
+   "minor": 0
   },
   "src": "official"
  },
  "0015B0": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "holdings": {
-   "Agility Robotics Inc": 431.78,
-   "BLOOM ENERGY CORPORATION": 231.32,
-   "IonQ Inc": 169.44,
-   "Amazon.com Inc": 150.62,
-   "Tempus AI Inc": 137.98,
-   "COCA-COLA CO/THE": 124.63,
-   "Palantir Technologies Inc -A": 122.49,
-   "AXT Inc": 116.61,
-   "Anthropic PBC": 107.29,
-   "ALPHABET INC-CL A": 97.29,
-   "Bending Spoons SpA": 96.73,
-   "Space Exploration Technologies Corp": 92.16,
-   "Cloudflare Inc": 80.06,
-   "NVIDIA Corp": 66.66,
-   "ARISTA NETWORKS": 60.82,
-   "OKTA INC": 57.73,
-   "COHERENT CORP": 57.72,
-   "TESLA MOTORS": 56.79,
-   "Pure Storage Inc": 45.53,
-   "MICROSOFT": 44.67,
-   "Guardant Health Inc": 44.62,
-   "ADVANCED MICRO DEVICES": 42.05,
-   "APPLE Inc": 38.73,
-   "ABBVIE INC": 37.35,
-   "BROADCOM LTD": 32.79,
-   "Meta Platforms Inc-CL A": 30.74,
-   "CROWDSTRIKE HOLDINGS INC - A": 30.71,
-   "FORTINET INC": 27.0,
-   "ILLUMINA INC": 26.86,
-   "Lumentum Holdings Inc": 25.16,
-   "MICRON TECH": 25.03,
-   "Natera Inc": 23.11,
-   "THERMO FISHER SCIENTIFIC INC": 19.98,
-   "PALO ALTO NETWORKS INC": 19.2,
-   "NETAPP INC": 14.48,
-   "NXP SEMICONDUCTORS NV": 10.86,
-   "ELI LILLY & CO": 9.32,
-   "Snowflake Inc   - CL A": 8.63,
-   "TEXAS INSTRUMENTS": 8.2,
-   "TERADYNE INC": 8.17,
-   "SK hynix Inc": 4.8,
-   "MONGODB INC": 3.98
+   "Agility Robotics Inc": 433.6,
+   "BLOOM ENERGY CORPORATION": 232.3,
+   "IonQ Inc": 170.16,
+   "Amazon.com Inc": 151.26,
+   "Tempus AI Inc": 138.57,
+   "COCA-COLA CO/THE": 125.16,
+   "Palantir Technologies Inc -A": 123.01,
+   "AXT Inc": 117.1,
+   "Anthropic PBC": 107.75,
+   "ALPHABET INC-CL A": 97.7,
+   "Bending Spoons SpA": 97.14,
+   "Space Exploration Technologies Corp": 92.55,
+   "Cloudflare Inc": 80.4,
+   "NVIDIA Corp": 66.94,
+   "ARISTA NETWORKS": 61.08,
+   "OKTA INC": 57.98,
+   "COHERENT CORP": 57.96,
+   "TESLA MOTORS": 57.03,
+   "Pure Storage Inc": 45.72,
+   "MICROSOFT": 44.86,
+   "Guardant Health Inc": 44.81,
+   "ADVANCED MICRO DEVICES": 42.22,
+   "APPLE Inc": 38.89,
+   "ABBVIE INC": 37.51,
+   "BROADCOM LTD": 32.92,
+   "Meta Platforms Inc-CL A": 30.87,
+   "CROWDSTRIKE HOLDINGS INC - A": 30.84,
+   "FORTINET INC": 27.11,
+   "ILLUMINA INC": 26.97,
+   "Lumentum Holdings Inc": 25.27,
+   "MICRON TECH": 25.14,
+   "Natera Inc": 23.21,
+   "THERMO FISHER SCIENTIFIC INC": 20.07,
+   "PALO ALTO NETWORKS INC": 19.28,
+   "NETAPP INC": 14.55,
+   "NXP SEMICONDUCTORS NV": 10.9,
+   "ELI LILLY & CO": 9.36,
+   "Snowflake Inc   - CL A": 8.66,
+   "TEXAS INSTRUMENTS": 8.23,
+   "TERADYNE INC": 8.2,
+   "SK hynix Inc": 4.82,
+   "MONGODB INC": 4.0
   },
   "last_diff": {
-   "from": "2026-12-01",
-   "to": "2026-12-02",
-   "added": [
-    [
-     "Pure Storage Inc",
-     45.53
-    ]
-   ],
-   "removed": [
-    [
-     "Akamai Technologies Inc",
-     30.29
-    ],
-    [
-     "DATADOG INC - CLASS A",
-     7.21
-    ]
-   ],
-   "changed": [
-    [
-     "TESLA MOTORS",
-     32.39,
-     56.79,
-     71.41010388615376
-    ],
-    [
-     "Meta Platforms Inc-CL A",
-     19.41,
-     30.74,
-     54.829540617235835
-    ],
-    [
-     "TEXAS INSTRUMENTS",
-     14.82,
-     8.2,
-     -45.90699027295122
-    ],
-    [
-     "NXP SEMICONDUCTORS NV",
-     18.39,
-     10.86,
-     -42.26707072294188
-    ],
-    [
-     "Snowflake Inc   - CL A",
-     14.27,
-     8.63,
-     -40.87620260946153
-    ],
-    [
-     "COHERENT CORP",
-     40.95,
-     57.72,
-     37.799586312334185
-    ],
-    [
-     "COCA-COLA CO/THE",
-     169.47,
-     124.63,
-     -28.103911542138846
-    ],
-    [
-     "ADVANCED MICRO DEVICES",
-     52.77,
-     42.05,
-     -22.09696036016402
-    ],
-    [
-     "ABBVIE INC",
-     45.26,
-     37.35,
-     -19.32266310858634
-    ],
-    [
-     "MICRON TECH",
-     20.6,
-     25.03,
-     18.78705811032573
-    ],
-    [
-     "Space Exploration Technologies Corp",
-     76.55,
-     92.16,
-     17.698998784330627
-    ],
-    [
-     "ELI LILLY & CO",
-     11.05,
-     9.32,
-     -17.54269587547374
-    ],
-    [
-     "MICROSOFT",
-     48.53,
-     44.67,
-     -10.012712997246524
-    ],
-    [
-     "Amazon.com Inc",
-     156.97,
-     150.62,
-     -6.1916531869492815
-    ]
-   ],
+   "from": "2026-12-02",
+   "to": "2026-12-03",
+   "added": [],
+   "removed": [],
+   "changed": [],
    "small": [],
    "minor": 0
   },

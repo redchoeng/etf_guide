@@ -1,216 +1,153 @@
 {
  "426030": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "holdings": {
    "Alphabet Inc": 124.0,
-   "Bloom Energy Corp": 159.0,
    "Amazon.com Inc": 139.0,
+   "Bloom Energy Corp": 159.0,
    "Microsoft Corp": 74.0,
    "Apple Inc": 96.0,
-   "Tesla Inc": 63.0,
+   "Tesla Inc": 57.0,
    "Meta Platforms Inc": 36.0,
    "Palo Alto Networks Inc": 44.0,
-   "Advanced Micro Devices Inc": 40.0,
    "Anthropic PBC": 159.0,
+   "Advanced Micro Devices Inc": 40.0,
    "NVIDIA Corp": 112.0,
-   "Space Exploration Technologies Corp": 111.0,
    "Broadcom Inc": 44.0,
    "Crowdstrike Holdings Inc": 51.0,
    "Palantir Technologies Inc": 73.0,
-   "QUALCOMM Inc": 66.0,
+   "Space Exploration Technologies Corp": 90.0,
    "Okta Inc": 47.0,
+   "QUALCOMM Inc": 66.0,
    "SK hynix Inc": 76.0,
    "Intel Corp": 162.0,
-   "Texas Instruments Inc": 33.0,
    "Quantinuum Inc": 166.0,
    "Arista Networks Inc": 42.0,
    "Micron Technology Inc": 11.0,
-   "IonQ Inc": 203.0,
-   "Seagate Technology Holdings PLC": 12.0,
    "Eli Lilly & Co": 5.0,
+   "Texas Instruments Inc": 24.0,
+   "Seagate Technology Holdings PLC": 12.0,
+   "IonQ Inc": 203.0,
    "Western Digital Corp": 18.0,
    "International Business Machines Corp": 20.0,
+   "Cloudflare Inc": 13.0,
    "GE Vernova Inc": 6.0,
    "Taiwan Semiconductor Manufacturing Co Ltd": 13.0,
-   "Dell Technologies Inc": 12.0,
    "Cisco Systems Inc": 41.0,
-   "Astera Labs Inc": 20.0,
+   "Dell Technologies Inc": 12.0,
    "Sandisk Corp": 40.0,
+   "Astera Labs Inc": 20.0,
    "Bending Spoons SpA": 93.0,
-   "Nebius Group NV": 34.0,
-   "CoreWeave Inc": 71.0,
    "Marvell Technology Inc": 23.0,
    "Lumentum Holdings Inc": 6.0,
+   "Nebius Group NV": 34.0,
+   "CoreWeave Inc": 71.0,
    "Agility Robotics Inc": 394.0,
-   "KLA Corp": 21.0,
-   "Teradyne Inc": 11.0,
-   "JFrog Ltd": 23.0
+   "JFrog Ltd": 23.0,
+   "Teradyne Inc": 11.0
   },
   "last_diff": {
-   "from": "2026-12-03",
-   "to": "2026-12-04",
-   "added": [],
-   "removed": [],
-   "changed": [],
+   "from": "2026-12-07",
+   "to": "2026-12-08",
+   "added": [
+    [
+     "Cloudflare Inc",
+     13.0
+    ]
+   ],
+   "removed": [
+    [
+     "KLA Corp",
+     21.0
+    ]
+   ],
+   "changed": [
+    [
+     "Texas Instruments Inc",
+     33.0,
+     24.0,
+     -27.272727272727266
+    ],
+    [
+     "Space Exploration Technologies Corp",
+     111.0,
+     90.0,
+     -18.91891891891892
+    ],
+    [
+     "Tesla Inc",
+     63.0,
+     57.0,
+     -9.523809523809518
+    ]
+   ],
    "small": [],
    "minor": 0
   },
   "src": "official"
  },
  "0015B0": {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "holdings": {
-   "Agility Robotics Inc": 429.91,
-   "BLOOM ENERGY CORPORATION": 230.32,
-   "IonQ Inc": 168.71,
-   "Amazon.com Inc": 149.97,
-   "Tempus AI Inc": 137.39,
-   "Anthropic PBC": 128.35,
-   "Palantir Technologies Inc -A": 121.96,
-   "ALPHABET INC-CL A": 116.43,
-   "AXT Inc": 116.11,
-   "Bending Spoons SpA": 96.31,
-   "Space Exploration Technologies Corp": 91.76,
-   "NVIDIA Corp": 82.02,
-   "Cloudflare Inc": 79.71,
-   "ARISTA NETWORKS": 72.3,
-   "COHERENT CORP": 66.27,
-   "TESLA MOTORS": 60.46,
-   "COCA-COLA CO/THE": 59.28,
-   "Pure Storage Inc": 45.33,
-   "MICROSOFT": 44.48,
-   "ADVANCED MICRO DEVICES": 41.86,
-   "BROADCOM LTD": 39.49,
-   "APPLE Inc": 38.56,
-   "Meta Platforms Inc-CL A": 37.46,
-   "Guardant Health Inc": 34.46,
-   "CROWDSTRIKE HOLDINGS INC - A": 30.58,
-   "Cerebras Systems Inc": 29.35,
-   "ABBVIE INC": 29.21,
-   "FORTINET INC": 26.88,
-   "Lumentum Holdings Inc": 25.05,
-   "MICRON TECH": 24.92,
-   "OKTA INC": 20.59,
-   "THERMO FISHER SCIENTIFIC INC": 19.9,
-   "PALO ALTO NETWORKS INC": 19.11,
-   "ILLUMINA INC": 18.76,
-   "Natera Inc": 18.02,
-   "NXP SEMICONDUCTORS NV": 10.81,
-   "Snowflake Inc   - CL A": 8.59,
-   "TEXAS INSTRUMENTS": 8.16,
-   "TERADYNE INC": 8.13,
-   "ELI LILLY & CO": 7.28,
-   "SK hynix Inc": 4.78
+   "Agility Robotics Inc": 423.89,
+   "BLOOM ENERGY CORPORATION": 227.09,
+   "IonQ Inc": 166.34,
+   "Amazon.com Inc": 147.87,
+   "Tempus AI Inc": 135.46,
+   "Anthropic PBC": 126.56,
+   "Palantir Technologies Inc -A": 120.25,
+   "ALPHABET INC-CL A": 114.8,
+   "AXT Inc": 114.48,
+   "Bending Spoons SpA": 94.96,
+   "Space Exploration Technologies Corp": 90.48,
+   "NVIDIA Corp": 80.87,
+   "Cloudflare Inc": 78.6,
+   "ARISTA NETWORKS": 71.29,
+   "COHERENT CORP": 65.34,
+   "TESLA MOTORS": 59.62,
+   "Pure Storage Inc": 44.69,
+   "MICROSOFT": 43.86,
+   "ADVANCED MICRO DEVICES": 41.28,
+   "BROADCOM LTD": 38.94,
+   "APPLE Inc": 38.02,
+   "Meta Platforms Inc-CL A": 36.93,
+   "Guardant Health Inc": 33.97,
+   "CROWDSTRIKE HOLDINGS INC - A": 30.15,
+   "Cerebras Systems Inc": 28.94,
+   "ABBVIE INC": 28.8,
+   "FORTINET INC": 26.51,
+   "Lumentum Holdings Inc": 24.7,
+   "MICRON TECH": 24.57,
+   "OKTA INC": 20.3,
+   "THERMO FISHER SCIENTIFIC INC": 19.62,
+   "PALO ALTO NETWORKS INC": 18.84,
+   "ILLUMINA INC": 18.5,
+   "Natera Inc": 17.77,
+   "AMGEN INC": 11.0,
+   "NXP SEMICONDUCTORS NV": 10.66,
+   "Snowflake Inc   - CL A": 8.47,
+   "TEXAS INSTRUMENTS": 8.05,
+   "TERADYNE INC": 8.02,
+   "ELI LILLY & CO": 7.18,
+   "SK hynix Inc": 4.71,
+   "COCA-COLA CO/THE": 1.02
   },
   "last_diff": {
-   "from": "2026-12-03",
-   "to": "2026-12-04",
+   "from": "2026-12-04",
+   "to": "2026-12-07",
    "added": [
     [
-     "Cerebras Systems Inc",
-     29.35
+     "AMGEN INC",
+     11.0
     ]
    ],
-   "removed": [
-    [
-     "NETAPP INC",
-     14.55
-    ],
-    [
-     "MONGODB INC",
-     4.0
-    ]
-   ],
+   "removed": [],
    "changed": [
     [
-     "OKTA INC",
-     57.98,
-     20.59,
-     -64.18264527659623
-    ],
-    [
      "COCA-COLA CO/THE",
-     125.16,
      59.28,
-     -52.22969513119925
-    ],
-    [
-     "ILLUMINA INC",
-     26.97,
-     18.76,
-     -29.843605740501417
-    ],
-    [
-     "NVIDIA Corp",
-     66.94,
-     82.02,
-     23.580352420519674
-    ],
-    [
-     "Guardant Health Inc",
-     44.81,
-     34.46,
-     -22.436802977964305
-    ],
-    [
-     "Meta Platforms Inc-CL A",
-     30.87,
-     37.46,
-     22.390163796582158
-    ],
-    [
-     "Natera Inc",
-     23.21,
-     18.02,
-     -21.694003861379358
-    ],
-    [
-     "ELI LILLY & CO",
-     9.36,
-     7.28,
-     -21.553982040685042
-    ],
-    [
-     "ABBVIE INC",
-     37.51,
-     29.21,
-     -21.458378103651185
-    ],
-    [
-     "BROADCOM LTD",
-     32.92,
-     39.49,
-     20.98810641780993
-    ],
-    [
-     "ALPHABET INC-CL A",
-     97.7,
-     116.43,
-     20.194807485052422
-    ],
-    [
-     "Anthropic PBC",
-     107.75,
-     128.35,
-     20.141753590590184
-    ],
-    [
-     "ARISTA NETWORKS",
-     61.08,
-     72.3,
-     19.386340831991376
-    ],
-    [
-     "COHERENT CORP",
-     57.96,
-     66.27,
-     15.31982276317217
-    ],
-    [
-     "TESLA MOTORS",
-     57.03,
-     60.46,
-     6.925217836180536
+     1.02,
+     -98.25491593524139
     ]
    ],
    "small": [],
